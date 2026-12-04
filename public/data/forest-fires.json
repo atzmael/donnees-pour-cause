@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T11:32:53.915Z",
-  "effisCutoffAt": "2026-11-24T07:48:13.469Z",
+  "updatedAt": "2026-12-04T16:59:38.266Z",
+  "effisCutoffAt": "2026-12-04T07:52:47.938Z",
   "earliestYear": 2006,
   "latestConsolidatedYear": 2025,
   "currentYear": 2026,
@@ -7204,8 +7204,8 @@
     "2026": {
       "source": "EFFIS",
       "status": "provisional",
-      "fireCount": 1765,
-      "burnedArea": 109460,
+      "fireCount": 1766,
+      "burnedArea": 109461,
       "forestBurnedArea": 52104.8,
       "forestShare": 47.6,
       "departments": {
@@ -7390,8 +7390,8 @@
           "forestShare": 59.3
         },
         "48": {
-          "fireCount": 140,
-          "burnedArea": 2446,
+          "fireCount": 141,
+          "burnedArea": 2447,
           "forestBurnedArea": 424.6,
           "forestShare": 17.4
         },
