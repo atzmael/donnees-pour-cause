@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T16:42:09.182Z",
-  "effisCutoffAt": "2026-12-07T09:42:19.813Z",
+  "updatedAt": "2026-12-09T16:40:24.357Z",
+  "effisCutoffAt": "2026-12-09T13:17:58.237Z",
   "earliestYear": 2006,
   "latestConsolidatedYear": 2025,
   "currentYear": 2026,
@@ -7204,9 +7204,9 @@
     "2026": {
       "source": "EFFIS",
       "status": "provisional",
-      "fireCount": 1767,
-      "burnedArea": 109477,
-      "forestBurnedArea": 52104.8,
+      "fireCount": 1775,
+      "burnedArea": 109531,
+      "forestBurnedArea": 52106.8,
       "forestShare": 47.6,
       "departments": {
         "11": {
@@ -7288,9 +7288,9 @@
           "forestShare": 82.7
         },
         "30": {
-          "fireCount": 27,
-          "burnedArea": 1014,
-          "forestBurnedArea": 407.2,
+          "fireCount": 28,
+          "burnedArea": 1019,
+          "forestBurnedArea": 409.2,
           "forestShare": 40.2
         },
         "31": {
@@ -7390,10 +7390,10 @@
           "forestShare": 59.3
         },
         "48": {
-          "fireCount": 141,
-          "burnedArea": 2447,
+          "fireCount": 145,
+          "burnedArea": 2467,
           "forestBurnedArea": 424.6,
-          "forestShare": 17.4
+          "forestShare": 17.2
         },
         "49": {
           "fireCount": 5,
@@ -7438,8 +7438,8 @@
           "forestShare": 10.7
         },
         "64": {
-          "fireCount": 835,
-          "burnedArea": 28127,
+          "fireCount": 836,
+          "burnedArea": 28152,
           "forestBurnedArea": 4040,
           "forestShare": 14.4
         },
@@ -7600,16 +7600,16 @@
           "forestShare": 12.4
         },
         "2B": {
-          "fireCount": 51,
-          "burnedArea": 2428,
+          "fireCount": 52,
+          "burnedArea": 2430,
           "forestBurnedArea": 796.8,
           "forestShare": 32.8
         },
         "2A": {
-          "fireCount": 16,
-          "burnedArea": 354,
+          "fireCount": 17,
+          "burnedArea": 356,
           "forestBurnedArea": 37,
-          "forestShare": 10.5
+          "forestShare": 10.4
         }
       }
     }
