@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T05:04:16.197Z",
-  "effisCutoffAt": "2026-12-11T08:22:31.679Z",
+  "updatedAt": "2026-12-14T22:34:49.251Z",
+  "effisCutoffAt": "2026-12-14T09:21:22.617Z",
   "earliestYear": 2006,
   "latestConsolidatedYear": 2025,
   "currentYear": 2026,
@@ -7204,10 +7204,10 @@
     "2026": {
       "source": "EFFIS",
       "status": "provisional",
-      "fireCount": 1780,
-      "burnedArea": 109573,
-      "forestBurnedArea": 52109.5,
-      "forestShare": 47.6,
+      "fireCount": 1785,
+      "burnedArea": 109639,
+      "forestBurnedArea": 52113.9,
+      "forestShare": 47.5,
       "departments": {
         "11": {
           "fireCount": 4,
@@ -7216,10 +7216,10 @@
           "forestShare": 56.4
         },
         "12": {
-          "fireCount": 23,
-          "burnedArea": 523,
-          "forestBurnedArea": 128.1,
-          "forestShare": 24.5
+          "fireCount": 24,
+          "burnedArea": 530,
+          "forestBurnedArea": 129.3,
+          "forestShare": 24.4
         },
         "13": {
           "fireCount": 9,
@@ -7228,10 +7228,10 @@
           "forestShare": 93.7
         },
         "15": {
-          "fireCount": 43,
-          "burnedArea": 302,
+          "fireCount": 44,
+          "burnedArea": 305,
           "forestBurnedArea": 17.7,
-          "forestShare": 5.9
+          "forestShare": 5.8
         },
         "16": {
           "fireCount": 1,
@@ -7288,10 +7288,10 @@
           "forestShare": 82.7
         },
         "30": {
-          "fireCount": 28,
-          "burnedArea": 1019,
-          "forestBurnedArea": 409.2,
-          "forestShare": 40.2
+          "fireCount": 29,
+          "burnedArea": 1027,
+          "forestBurnedArea": 408.4,
+          "forestShare": 39.8
         },
         "31": {
           "fireCount": 12,
@@ -7390,9 +7390,9 @@
           "forestShare": 59.3
         },
         "48": {
-          "fireCount": 145,
-          "burnedArea": 2467,
-          "forestBurnedArea": 424.6,
+          "fireCount": 146,
+          "burnedArea": 2499,
+          "forestBurnedArea": 428.6,
           "forestShare": 17.2
         },
         "49": {
@@ -7600,10 +7600,10 @@
           "forestShare": 12.3
         },
         "2B": {
-          "fireCount": 52,
-          "burnedArea": 2430,
+          "fireCount": 53,
+          "burnedArea": 2446,
           "forestBurnedArea": 796.8,
-          "forestShare": 32.8
+          "forestShare": 32.6
         },
         "2A": {
           "fireCount": 17,
