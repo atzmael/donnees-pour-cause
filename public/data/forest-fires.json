@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T03:55:56.698Z",
-  "effisCutoffAt": "2026-12-21T08:25:58.127Z",
+  "updatedAt": "2026-12-22T11:33:45.570Z",
+  "effisCutoffAt": "2026-12-22T08:04:36.150Z",
   "earliestYear": 2006,
   "latestConsolidatedYear": 2025,
   "currentYear": 2026,
@@ -7204,9 +7204,9 @@
     "2026": {
       "source": "EFFIS",
       "status": "provisional",
-      "fireCount": 1794,
-      "burnedArea": 109730,
-      "forestBurnedArea": 52118,
+      "fireCount": 1796,
+      "burnedArea": 109745,
+      "forestBurnedArea": 52122.4,
       "forestShare": 47.5,
       "departments": {
         "11": {
@@ -7294,10 +7294,10 @@
           "forestShare": 39.8
         },
         "31": {
-          "fireCount": 12,
-          "burnedArea": 95,
-          "forestBurnedArea": 0.8,
-          "forestShare": 0.8
+          "fireCount": 13,
+          "burnedArea": 105,
+          "forestBurnedArea": 5.2,
+          "forestShare": 5
         },
         "33": {
           "fireCount": 22,
@@ -7582,10 +7582,10 @@
           "forestShare": 26
         },
         "06": {
-          "fireCount": 16,
-          "burnedArea": 159,
+          "fireCount": 17,
+          "burnedArea": 164,
           "forestBurnedArea": 10.5,
-          "forestShare": 6.6
+          "forestShare": 6.4
         },
         "05": {
           "fireCount": 2,
